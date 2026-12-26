@@ -321,3 +321,30 @@ This is an educational maintenance-triage demonstration, not a safety-certified 
 **Project:** Intelligent Maintenance Agent (Agentic AI + SQL)  
 **Purpose:** Demonstrate natural-language complaint processing, AI/rule-based classification, priority assignment, structured JSON validation, and SQL persistence.
 >>>>>>> origin/main
+
+
+Subject: OpsFlo AI Developer Intern – Technical Assessment Submission
+
+Dear OpsFlo Hiring Team,
+
+I have completed the AI Developer Intern technical assessment and submitted my solutions for the following tasks:
+
+Task 1 – Intelligent Maintenance Agent
+Task 4 – Maintenance RAG Assistant
+
+GitHub Repository:
+https://github.com/Prasad8790-Git/-opsflo-ai-developer-assignment
+
+The repository contains:
+
+Structured source code for both selected tasks.
+README files with setup and execution instructions.
+Sample inputs and outputs.
+Implementation and architecture documentation.
+Assumptions, technical trade-offs, and potential production improvements.
+Required dependencies and instructions to run and test the applications.
+
+Thank you for providing this opportunity. I look forward to your feedback.
+
+Best regards,
+Durga Prasad
