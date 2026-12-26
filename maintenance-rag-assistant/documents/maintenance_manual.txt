@@ -1,0 +1,8 @@
+INDUSTRIAL CONVEYOR - ROUTINE MAINTENANCE
+
+Inspect the conveyor belt surface for cuts, fraying, and material buildup during routine checks.
+Check belt tension regularly. A belt that is too loose can slip; use the equipment manufacturer's tension specification when adjustment is required.
+Inspect rollers and pulleys for visible wear and confirm that rollers are aligned.
+Check that guards are fitted before returning the conveyor to service.
+Record inspection findings in the maintenance log.
+Do not adjust belt tension while the conveyor is running.

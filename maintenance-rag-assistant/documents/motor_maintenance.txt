@@ -1,0 +1,6 @@
+ELECTRIC MOTOR - BASIC CHECKS
+
+During scheduled inspections, look for loose mounting bolts, damaged cables, blocked ventilation openings, and visible contamination.
+Keep motor ventilation openings clear.
+Do not open motor terminal boxes unless you are trained and authorized and the electrical supply has been isolated under the site's procedure.
+The maintenance schedule for each motor is defined by its equipment manufacturer. This document does not specify a universal inspection interval.

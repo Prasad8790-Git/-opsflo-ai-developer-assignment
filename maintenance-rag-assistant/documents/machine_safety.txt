@@ -1,0 +1,8 @@
+MACHINE SAFETY - ISOLATION AND REPAIR
+
+Stop the machine before inspection, cleaning, lubrication, or repair.
+Before maintenance begins, isolate the machine from its energy sources and apply the site's lockout/tagout procedure.
+Verify that the machine cannot start unexpectedly before placing hands or tools near moving parts.
+Never remove a guard while equipment is operating.
+Only trained and authorized personnel may carry out electrical work.
+If the isolation status is uncertain, do not begin work; contact the site supervisor.

@@ -1,0 +1,7 @@
+LUBRICATION - GENERAL WORK INSTRUCTION
+
+Use only the lubricant grade specified by the equipment manufacturer.
+Follow the manufacturer's lubrication interval and quantity; this guide does not define universal values.
+Stop and isolate equipment before lubricating components that could expose a worker to moving parts.
+Wipe away excess lubricant and record the work in the maintenance log.
+Do not mix different lubricant types unless the equipment manufacturer confirms they are compatible.

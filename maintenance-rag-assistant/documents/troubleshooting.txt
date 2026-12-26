@@ -1,0 +1,7 @@
+CONVEYOR TROUBLESHOOTING GUIDE
+
+If a conveyor vibrates unusually, stop the conveyor and follow the site isolation procedure before inspecting it.
+Inspect roller alignment and look for damaged or worn rollers.
+Check belt tension against the manufacturer's specification.
+Look for material buildup on rollers and pulleys and remove buildup only after the machine has been isolated.
+If vibration continues after the listed checks, report the issue to maintenance supervision. This guide does not specify vibration limits or balancing procedures.
